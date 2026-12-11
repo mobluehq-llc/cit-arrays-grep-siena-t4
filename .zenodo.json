@@ -1,0 +1,9 @@
+{
+  "title": "Smaller constrained covering arrays for the grep and siena combinatorial-testing benchmarks (strength 4)",
+  "upload_type": "dataset",
+  "version": "v1.0",
+  "description": "<p>Two constrained covering arrays, each smaller than the best size published for its model in the 2023 CT-Competition results: grep (INDUSTRIAL_9, Petke et al. grep_v0_1_small), strength 4, 281 rows (best published 287); siena (INDUSTRIAL_13, siena_v0_small), strength 4, 188 rows (best published 201). They were found with AL, the automated learning software developed by MOBLUEHQ. A standard-library Python checker is included; the model files are linked, not included.</p>",
+  "creators": [{"name": "Faust, Adam", "affiliation": "MOBLUEHQ, Inc."}],
+  "license": "cc-by-4.0",
+  "keywords": ["combinatorial testing", "covering arrays", "constrained covering arrays", "software testing", "benchmark"]
+}
